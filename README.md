@@ -1,5 +1,7 @@
 # Cybersecurity | SOC Analyst L1 Aspirant
 
+I am a cybersecurity fresher seeking SOC Analyst L1 and security monitoring opportunities. I focus on practical, evidence-based investigations and clear incident reporting.
+
 I am a cybersecurity fresher building hands-on experience in security monitoring, incident investigation, threat detection, and defensive security through practical projects.
 
 ## Technical Skills
@@ -20,6 +22,7 @@ I am a cybersecurity fresher building hands-on experience in security monitoring
 | [Mini-SOC-Lab](https://github.com/bhanutejabatchu/Mini-SOC-Lab) | Wazuh SIEM and Windows endpoint monitoring |
 | [Phishing Email Investigation](https://github.com/bhanutejabatchu/Phishing-Email-Investigation) | Phishing analysis and IOC extraction |
 | [Windows Login Investigation](https://github.com/bhanutejabatchu/Windows-Login-Investigation) | Windows authentication log analysis |
+| [Vulnerability Scanner](https://github.com/bhanutejabatchu/vulnerability-scanner) | Python network exposure and HTTP header analysis (under development) |
 | [Password Analyzer](https://github.com/bhanutejabatchu/password-analyzer) | Password strength and breach checking |
 
 ## Currently Learning
