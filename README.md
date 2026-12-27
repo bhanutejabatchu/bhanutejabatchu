@@ -1,16 +1,35 @@
-## Hi there 👋
+# Cybersecurity | SOC Analyst L1 Aspirant
 
-<!--
-**bhanutejabatchu/bhanutejabatchu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a cybersecurity fresher building hands-on experience in security monitoring, incident investigation, threat detection, and defensive security through practical projects.
 
-Here are some ideas to get you started:
+## Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **SIEM:** Wazuh
+- **Security Monitoring:** Windows Event Logs, Event Viewer
+- **Incident Response:** Alert triage, log analysis, evidence collection
+- **Threat Detection:** MITRE ATT&CK, IOC analysis, detection concepts
+- **Operating Systems:** Windows, Linux
+- **Programming:** Python, PowerShell
+- **Tools:** Git, GitHub, Jupyter Notebook
+
+## Featured Projects
+
+| Project | Focus |
+|---|---|
+| [Cyberion-ThreatShield](https://github.com/bhanutejabatchu/Cyberion-ThreatShield) | Threat hunting and incident response |
+| [Mini-SOC-Lab](https://github.com/bhanutejabatchu/Mini-SOC-Lab) | Wazuh SIEM and Windows endpoint monitoring |
+| [Phishing Email Investigation](https://github.com/bhanutejabatchu/Phishing-Email-Investigation) | Phishing analysis and IOC extraction |
+| [Windows Login Investigation](https://github.com/bhanutejabatchu/Windows-Login-Investigation) | Windows authentication log analysis |
+| [Password Analyzer](https://github.com/bhanutejabatchu/password-analyzer) | Password strength and breach checking |
+
+## Currently Learning
+
+- SOC alert triage and investigation
+- SIEM correlation and detection rules
+- Threat intelligence
+- Detection engineering
+- Incident response
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/bhanuteja-batchu-93ab13368/)
