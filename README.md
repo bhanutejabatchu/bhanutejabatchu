@@ -42,4 +42,10 @@ I am a cybersecurity fresher building hands-on experience in security monitoring
 
 **Certified Ethical Hacker (CEH v13)**  
 Issued by EC-Council | December 2026
+## 🏅 Achievements
+
+- 🎓 Earned Certified Ethical Hacker (CEH v13) certification from EC-Council – December 2026.
+- 🛡️ Built cybersecurity projects focused on SOC monitoring, threat hunting, and incident response.
+- 🔍 Developed practical skills in phishing investigation, Windows log analysis, and vulnerability assessment.
+
 
