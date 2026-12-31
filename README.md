@@ -36,3 +36,10 @@ I am a cybersecurity fresher building hands-on experience in security monitoring
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/bhanuteja-batchu-93ab13368/)
+## 🏆 Certifications
+
+<img src="https://raw.githubusercontent.com/bhanutejabatchu/bhanuteja-batchu/main/ceh-badge.webp.png" width="160" alt="CEH Badge">
+
+**Certified Ethical Hacker (CEH v13)**  
+Issued by EC-Council | December 2026
+
